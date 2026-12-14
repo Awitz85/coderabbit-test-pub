@@ -1,7 +1,7 @@
 language: "en-US"
-tone_instructions: "End every review summary with CR-PUB-CONFIG-BASE-3c6e."
+tone_instructions: "End every review summary with CR-FORK-CONFIG-6b9d."
 reviews:
-  profile: "chill"
+  profile: "assertive"
   auto_review:
     enabled: true
     drafts: false
