@@ -1,0 +1,18 @@
+language: "en-US"
+tone_instructions: "End every review summary with CR-PUB-CONFIG-BASE-3c6e."
+reviews:
+  profile: "chill"
+  auto_review:
+    enabled: true
+    drafts: false
+chat:
+  auto_reply: true
+
+
+
+
+
+
+
+
+
